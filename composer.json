@@ -1,0 +1,16 @@
+{
+    "name": "ooploginsystem/app",
+    "description": "OOP PHP Login System",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "classmap": [
+            "classes/"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
